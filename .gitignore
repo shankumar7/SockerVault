@@ -1,30 +1,20 @@
-# Node.js
-node_modules/
-npm-debug.log
-yarn-error.log
+# build output
+server/socketvault-server
+server/socketvault
+server/tests/unit
+server/src/*.o
+web/node_modules/
+web/dist/
 
-# Mac
-.DS_Store
-
-# C Compiled Binaries
-secure-file-transfer/c_backend/server
-secure-file-transfer/c_backend/client
-*.o
-*.out
-
-# Python (just in case)
-__pycache__/
-*.pyc
+# runtime data and secrets: never commit stored files, tokens or TLS keys
+storage/
+server/storage/
+*.pem
+*.key
+*.crt
 .env
-.venv
-venv/
+.env.*
+*.part
 
-# Storage / Temp files
-secure-file-transfer/storage/uploads/*
-secure-file-transfer/storage/temp/*
-!secure-file-transfer/storage/uploads/.gitkeep
-!secure-file-transfer/storage/temp/.gitkeep
-
-# Ignore large test files
-*.bin
-*.pdf
+.DS_Store
+__pycache__/

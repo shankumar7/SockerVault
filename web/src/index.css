@@ -202,3 +202,47 @@ tr:hover td {
     transform: translateY(0);
   }
 }
+
+/* --- v2 additions --- */
+body { align-items: flex-start; }
+.container { padding: 2rem 1rem; }
+.narrow { max-width: 420px; margin: 0 auto; }
+.muted { color: var(--text-muted); }
+.small { font-size: 0.85rem; }
+.row { display: flex; gap: 10px; }
+.wide { width: 100%; margin-top: 0.5rem; }
+.input-group { display: block; }
+.input-group span { display: block; font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0.35rem; }
+.card > p.muted { margin-bottom: 1.25rem; font-size: 0.9rem; }
+.btn:disabled { opacity: 0.5; cursor: default; transform: none; box-shadow: none; }
+.btn.small { padding: 0.5rem 1rem; font-size: 0.875rem; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.85em; }
+.hash { cursor: copy; color: #a5b4fc; }
+.badge.warn { background: rgba(251, 191, 36, 0.12); color: #fbbf24; }
+.error { color: #f87171; margin: 0.75rem 0; }
+.success { color: #34d399; margin: 0.75rem 0; }
+.drop {
+  border: 2px dashed var(--border); border-radius: 12px; padding: 1.75rem 1rem; text-align: center;
+  cursor: pointer; margin-bottom: 1rem; display: flex; flex-direction: column; gap: 0.35rem;
+  transition: border-color 0.2s, background 0.2s;
+}
+.drop:hover, .dragging .drop { border-color: var(--primary); background: rgba(99, 102, 241, 0.08); }
+.progress { display: flex; align-items: center; gap: 12px; margin: 0.5rem 0; font-size: 0.9rem; }
+.progress span { flex: 0 0 40%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bar { flex: 1; height: 6px; background: rgba(255, 255, 255, 0.08); border-radius: 3px; overflow: hidden; }
+.bar div { height: 100%; background: linear-gradient(90deg, #60a5fa, #c084fc); transition: width 0.2s; }
+td { vertical-align: middle; }
+td.name { font-weight: 500; overflow-wrap: anywhere; min-width: 9rem; }
+.nowrap { white-space: nowrap; }
+.actions { display: flex; gap: 8px; justify-content: flex-end; }
+td.empty { text-align: center; padding: 3rem 1rem; color: var(--text-muted); }
+@media (prefers-reduced-motion: reduce) { .card { animation: none; } }
+@media (max-width: 640px) {
+  .header-actions { flex-direction: column; align-items: flex-start; gap: 1rem; }
+  .card { padding: 1.25rem; }
+  th:nth-child(4), td:nth-child(4), th:nth-child(3), td:nth-child(3) { display: none; }
+  th, td { padding: 0.75rem 0.6rem; }
+  td.name { min-width: 0; }
+  .actions { flex-direction: column; }
+  .actions .btn { padding: 0.45rem 0.8rem; font-size: 0.8rem; }
+}
